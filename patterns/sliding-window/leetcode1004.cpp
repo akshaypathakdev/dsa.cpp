@@ -25,3 +25,33 @@
 #include <climits>
 
 using namespace std;
+
+class Solution
+{
+public:
+    int longestOnes(vector<int> &nums, int k)
+    {
+        vector<int> freq(2, 0);
+        int low = 0, high = 0;
+        int n = nums.size();
+        int res = INT_MIN;
+
+        for (high = 0; high < n; high++)
+        {
+            freq[nums[high]]++;
+
+            int length = high - low + 1;
+
+            while (freq[0] > k)
+            {
+                freq[nums[low]]--;
+                low++;
+
+                length = high - low + 1;
+            }
+
+            res = max(res, high - low + 1);
+        }
+        return res == INT_MIN ? 0 : res;
+    }
+};
