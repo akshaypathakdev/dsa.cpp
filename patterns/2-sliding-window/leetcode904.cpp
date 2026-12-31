@@ -20,7 +20,7 @@
 // If we had started at the first tree, we would only pick from trees [0,1].
 
 // Example 3:
-// Input: fruits = [1,2,3,2,2]
+// Input: fruits = [1,2,3,2,2]    
 // Output: 4
 // Explanation: We can pick from trees [2,3,2,2].
 // If we had started at the first tree, we would only pick from trees [1,2].
